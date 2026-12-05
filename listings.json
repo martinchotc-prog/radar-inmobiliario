@@ -1,6 +1,6 @@
 {
  "updatedAt": "2026-12-04T16:18:02Z",
- "note": "MercadoLibre: 4 nuevas (3 Centro, 1 Ciudad Vieja); 3 vendidas/retiradas detectadas (Ciudad Vieja y Centro) pero no se pudieron borrar: el borrado automático quedó bloqueado en este artifact público durante la corrida programada (pendiente de borrado manual: MLU-704331623, MLU-704776367, MLU-1526356194) · InfoCasas: Centro +1 nueva (IC-194701627). Ciudad Vieja: 1 aviso ya no aparece (IC-194644588, U$S 60.000) pero no se pudo borrar por permisos del artifact público en esta sesión automatizada — pendiente borrado manual. Punta del Este y resto de Centro sin cambios de stock. Piriápolis: 0 resultados válidos (igual que antes, sin avisos almacenados para esa zona).",
+ "note": "MercadoLibre sin actualizar desde 04/12/2026 · InfoCasas sin actualizar desde 04/12/2026",
  "listings": [
   {
    "firstSeen": "2026-12-03T16:04:31Z",
