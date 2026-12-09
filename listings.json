@@ -3,36 +3,6 @@
  "note": "MercadoLibre: 2 nuevas (1 Punta del Este, 1 Centro); 94 actualizadas; 12 vendidas/retiradas detectadas pero NO se pudieron borrar: el borrado automático sigue bloqueado en este artifact público durante corridas programadas. Pendientes de borrado manual (acumulado): MLU-703177115, MLU-704331623, MLU-698200891, MLU-1526356194, MLU-1531116158, MLU-1537455586, MLU-1538949690, MLU-1545042898, MLU-1551975482, MLU-704651025, MLU-704776367, MLU-704895337 · InfoCasas: sin publicaciones nuevas hoy; 64 actualizadas (lastSeen). 7 avisos ya no aparecen pero NO se pudieron borrar: el borrado automático sigue bloqueado en este artifact público durante corridas programadas. Pendientes de borrado manual (acumulado): IC-194193014, IC-194339671, IC-194565165, IC-194644588 (Ciudad Vieja), IC-194656863, IC-194675212, IC-194708528 (Centro). Punta del Este sin cambios. Piriápolis: 0 resultados válidos (como en corridas anteriores).",
  "listings": [
   {
-   "firstSeen": "2026-12-03T16:04:31Z",
-   "group": "ciudad_vieja",
-   "lastSeen": "2026-12-04T16:18:02Z",
-   "location": "Ciudad Vieja",
-   "price": 28000,
-   "priceLabel": "U$S 28.000",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Mono",
-   "type": null,
-   "url": "https://www.infocasas.com.uy/apartamento-en-venta-en-ciudad-vieja/194565165",
-   "id": "IC-194565165"
-  },
-  {
-   "firstSeen": "2026-10-29T15:23:38Z",
-   "group": "ciudad_vieja",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Ciudad Vieja",
-   "price": 28000,
-   "priceLabel": "U$S 28.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta Apartamento Ciudad Vieja",
-   "type": null,
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-703177115-venta-apartamento-ciudad-vieja-_JM",
-   "id": "MLU-703177115"
-  },
-  {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
    "lastSeen": "2026-12-09T00:00:00Z",
@@ -78,66 +48,6 @@
    "id": "MLU-1544648022"
   },
   {
-   "firstSeen": "2026-11-30T13:26:22Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Centro",
-   "price": 38000,
-   "priceLabel": "U$S 38.000",
-   "recencyBadge": "semana",
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta Apartamento O Local Comercial Con Renta, Excelente Oportunidad Para Inversores",
-   "type": "1 dormitorio",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-704895337-venta-apartamento-o-local-comercial-con-renta-excelente-oportunidad-para-inversores-_JM",
-   "id": "MLU-704895337"
-  },
-  {
-   "firstSeen": "2026-11-30T13:37:51Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T16:18:02Z",
-   "location": "Centro",
-   "price": 38000,
-   "priceLabel": "U$S 38.000",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Venta Apartamento O Local Comercial Con Renta, Excelente Oportunidad Para Inversores",
-   "type": "1 dormitorio",
-   "url": "https://www.infocasas.com.uy/venta-apartamento-o-local-comercial-con-renta-excelente-oportunidad-para-inversores/194675212",
-   "id": "IC-194675212"
-  },
-  {
-   "firstSeen": "2026-11-25T15:57:33Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Centro",
-   "price": 38000,
-   "priceLabel": "U$S 38.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta Oportunidad Inversion Apartamento O Local Centro",
-   "type": null,
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1545042898-venta-oportunidad-inversion-apartamento-o-local-centro-_JM",
-   "id": "MLU-1545042898"
-  },
-  {
-   "firstSeen": "2026-11-25T16:07:58Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T16:18:02Z",
-   "location": "Centro",
-   "price": 38000,
-   "priceLabel": "U$S 38.000",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Mono",
-   "type": null,
-   "url": "https://www.infocasas.com.uy/venta-oportunidad-inversion-apartamento-o-local-centro/194656863",
-   "id": "IC-194656863"
-  },
-  {
    "firstSeen": "2026-09-24T16:10:16.000Z",
    "group": "ciudad_vieja",
    "lastSeen": "2026-12-09T00:00:00Z",
@@ -168,21 +78,6 @@
    "id": "IC-194417133",
    "previousPrice": 44500,
    "previousPriceLabel": "U$S 44.500"
-  },
-  {
-   "firstSeen": "2026-11-09T14:05:18Z",
-   "group": "ciudad_vieja",
-   "lastSeen": "2026-12-04T16:18:02Z",
-   "location": "Ciudad Vieja",
-   "price": 44000,
-   "priceLabel": "U$S 44.000",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Mono",
-   "type": null,
-   "url": "https://www.infocasas.com.uy/venta-oficina-monoambiente-ciudad-vieja/194339671",
-   "id": "IC-194339671"
   },
   {
    "firstSeen": "2026-11-11T15:50:00Z",
@@ -322,21 +217,6 @@
    "id": "MLU-705211263"
   },
   {
-   "firstSeen": "2026-11-20T15:47:25Z",
-   "group": "ciudad_vieja",
-   "lastSeen": "2026-12-03T15:53:06Z",
-   "location": "Ciudad Vieja",
-   "price": 60000,
-   "priceLabel": "U$S 60.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Excelente Oportunidad De Inversión!!! Monoambiente Ciudad Vieja",
-   "type": "1 dormitorio",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-704331623-excelente-oportunidad-de-inversion-monoambiente-ciudad-vieja-_JM",
-   "id": "MLU-704331623"
-  },
-  {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
    "lastSeen": "2026-12-09T00:00:00Z",
@@ -350,36 +230,6 @@
    "type": "2 dormitorios",
    "url": "https://apartamento.mercadolibre.com.uy/MLU-695178871-apartamento-en-piriapolis-piriapolis-_JM",
    "id": "MLU-695178871"
-  },
-  {
-   "firstSeen": "2026-11-16T17:40:45Z",
-   "group": "centro",
-   "lastSeen": "2026-12-03T15:53:06Z",
-   "location": "Centro",
-   "price": 60000,
-   "priceLabel": "U$S 60.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Monoambiente Centro",
-   "type": "monoambiente",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1526356194-monoambiente-centro-_JM",
-   "id": "MLU-1526356194"
-  },
-  {
-   "firstSeen": "2026-11-23T18:11:53Z",
-   "group": "ciudad_vieja",
-   "lastSeen": "2026-12-03T16:04:31Z",
-   "location": "Ciudad Vieja",
-   "price": 60000,
-   "priceLabel": "U$S 60.000",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Apartamento En Venta En Ciudad Vieja",
-   "type": "1 dormitorio",
-   "url": "https://www.infocasas.com.uy/apartamento-en-venta-en-ciudad-vieja/194644588",
-   "id": "IC-194644588"
   },
   {
    "firstSeen": "2026-11-16T17:40:45Z",
@@ -425,21 +275,6 @@
    "type": "1 dormitorio",
    "url": "https://apartamento.mercadolibre.com.uy/MLU-705287361-venta-de-apartamento-monoambiente-en-centro-sur-_JM",
    "id": "MLU-705287361"
-  },
-  {
-   "firstSeen": "2026-11-25T15:57:33Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Centro",
-   "price": 62900,
-   "priceLabel": "U$S 62.900",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta De Apartamento Monoambiente En Centro Sur",
-   "type": "1 dormitorio",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-704651025-venta-de-apartamento-monoambiente-en-centro-sur-_JM",
-   "id": "MLU-704651025"
   },
   {
    "firstSeen": "2026-11-13T15:54:27Z",
@@ -1001,21 +836,6 @@
    "id": "MLU-1469351380"
   },
   {
-   "firstSeen": "2026-12-08T15:47:50Z",
-   "group": "centro",
-   "lastSeen": "2026-12-08T15:47:50Z",
-   "location": "Centro",
-   "price": 69000,
-   "priceLabel": "U$S 69.000",
-   "recencyBadge": "semana",
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Monoambiente Al Frente En Cordon",
-   "type": "monoambiente",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1551975482-monoambiente-al-frente-en-cordon-_JM",
-   "id": "MLU-1551975482"
-  },
-  {
    "firstSeen": "2026-11-30T13:26:22Z",
    "group": "centro",
    "lastSeen": "2026-12-09T00:00:00Z",
@@ -1089,21 +909,6 @@
    "type": "1 dormitorio",
    "url": "https://apartamento.mercadolibre.com.uy/MLU-1434603344-monoambiente-en-la-peninsula-de-punta-del-este-luminoso-y-con-cochera-_JM",
    "id": "MLU-1434603344"
-  },
-  {
-   "firstSeen": "2026-12-08T15:47:50Z",
-   "group": "centro",
-   "lastSeen": "2026-12-08T15:47:50Z",
-   "location": "Centro",
-   "price": 69000,
-   "priceLabel": "U$S 69.000",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Mono",
-   "type": null,
-   "url": "https://www.infocasas.com.uy/monoambiente-al-frente-en-cordon/194708528",
-   "id": "IC-194708528"
   },
   {
    "firstSeen": "2026-11-18T17:48:50Z",
@@ -1273,21 +1078,6 @@
    "id": "MLU-704742121"
   },
   {
-   "firstSeen": "2026-11-17T15:45:21Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Centro",
-   "price": 74900,
-   "priceLabel": "U$S 74.900",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta Apartamento En Centro (montevideo)",
-   "type": null,
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1538949690-venta-apartamento-en-centro-montevideo-_JM",
-   "id": "MLU-1538949690"
-  },
-  {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "centro",
    "lastSeen": "2026-12-09T00:00:00Z",
@@ -1301,21 +1091,6 @@
    "type": null,
    "url": "https://apartamento.mercadolibre.com.uy/MLU-1553749914-venta-apartamento-en-centro-montevideo-_JM",
    "id": "MLU-1553749914"
-  },
-  {
-   "firstSeen": "2026-10-30T16:55:00Z",
-   "group": "ciudad_vieja",
-   "lastSeen": "2026-12-04T16:18:02Z",
-   "location": "Ciudad Vieja",
-   "price": 74991,
-   "priceLabel": "U$S 74.991",
-   "recencyBadge": null,
-   "source": "infocasas",
-   "status": "confirmed",
-   "title": "Monoambiente AMUEBLADO C/RENTA /Frente/Ciudad vieja/mt Rambla y Hospital Maciel",
-   "type": "1 dormitorio",
-   "url": "https://www.infocasas.com.uy/monoambiente-amueblado-crenta-frenteciudad-viejamt-rambla-y-hospital-maciel/194193014",
-   "id": "IC-194193014"
   },
   {
    "firstSeen": "2026-11-26T15:59:27Z",
@@ -1361,21 +1136,6 @@
    "type": "monoambiente",
    "url": "https://apartamento.mercadolibre.com.uy/MLU-1533792192-monoambiente-en-el-centro-de-montevideo-_JM",
    "id": "MLU-1533792192"
-  },
-  {
-   "firstSeen": "2026-11-26T15:59:27Z",
-   "group": "centro",
-   "lastSeen": "2026-12-03T15:53:06Z",
-   "location": "Centro",
-   "price": 75000,
-   "priceLabel": "U$S 75.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta De Apartamento Monoambiente En Centro",
-   "type": "monoambiente",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-704776367-venta-de-apartamento-monoambiente-en-centro-_JM",
-   "id": "MLU-704776367"
   },
   {
    "firstSeen": "2026-11-27T15:46:33Z",
@@ -1571,21 +1331,6 @@
    "type": null,
    "url": "https://www.infocasas.com.uy/va495-oportunidad-monoambiente-al-frente-con-renta-centro/194002798",
    "id": "IC-194002798"
-  },
-  {
-   "firstSeen": "2026-11-16T17:40:45Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Centro",
-   "price": 77000,
-   "priceLabel": "U$S 77.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Se Vende Monoambiente En Centro, Excelente Ubicación, Acepta Banco",
-   "type": "monoambiente",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1531116158-se-vende-monoambiente-en-centro-excelente-ubicacion-acepta-banco-_JM",
-   "id": "MLU-1531116158"
   },
   {
    "firstSeen": "2026-10-23T16:15:00Z",
@@ -1828,21 +1573,6 @@
    "type": "2 dormitorios",
    "url": "https://apartamento.mercadolibre.com.uy/MLU-1551632290-venta-apartamento-centro-_JM",
    "id": "MLU-1551632290"
-  },
-  {
-   "firstSeen": "2026-12-04T15:58:00Z",
-   "group": "centro",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Centro",
-   "price": 79000,
-   "priceLabel": "U$S 79.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "",
-   "type": null,
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1537455586-venta-centro-destinovivienda-u-oficina-luminoso-_JM",
-   "id": "MLU-1537455586"
   },
   {
    "firstSeen": "2026-11-16T17:40:45Z",
@@ -2462,21 +2192,6 @@
    "type": "1 dormitorio",
    "url": "https://apartamento.mercadolibre.com.uy/MLU-694563381-venta-apartamento-1-dormitorio-en-peninsula-_JM",
    "id": "MLU-694563381"
-  },
-  {
-   "firstSeen": "2026-09-24T00:09:42.000Z",
-   "group": "costa",
-   "lastSeen": "2026-12-04T15:58:00Z",
-   "location": "Piriápolis",
-   "price": 90000,
-   "priceLabel": "U$S 90.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Oportunidad De Inversión, Piriápolis",
-   "type": null,
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-698200891-oportunidad-de-inversion-_JM",
-   "id": "MLU-698200891"
   },
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
