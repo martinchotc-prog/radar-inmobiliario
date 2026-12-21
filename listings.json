@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T15:43:27Z",
- "note": "MercadoLibre sin actualizar desde 18/12/2026 · InfoCasas sin actualizar desde 18/12/2026",
+ "updatedAt": "2026-12-21T15:48:33Z",
+ "note": "MercadoLibre: 5 nuevas, 2 retiradas · InfoCasas: 2 nuevas, 1 retiradas",
  "listings": [
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Piriápolis",
    "price": 30000,
    "priceLabel": "U$S 30.000",
@@ -20,7 +20,7 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 35000,
    "priceLabel": "U$S 35.000",
@@ -35,7 +35,7 @@
   {
    "firstSeen": "2026-09-24T16:10:16.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 39500,
    "priceLabel": "U$S 39.500",
@@ -50,7 +50,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 43000,
    "priceLabel": "U$S 43.000",
@@ -67,7 +67,7 @@
   {
    "firstSeen": "2026-12-17T15:50:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 44000,
    "priceLabel": "U$S 44.000",
@@ -82,7 +82,7 @@
   {
    "firstSeen": "2026-12-17T15:35:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 44000,
    "priceLabel": "U$S 44.000",
@@ -97,7 +97,7 @@
   {
    "firstSeen": "2026-11-11T15:50:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 45000,
    "priceLabel": "U$S 45.000",
@@ -112,7 +112,7 @@
   {
    "firstSeen": "2026-11-23T18:11:53Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 45000,
    "priceLabel": "U$S 45.000",
@@ -127,7 +127,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 47000,
    "priceLabel": "U$S 47.000",
@@ -142,7 +142,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 47000,
    "priceLabel": "U$S 47.000",
@@ -157,7 +157,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 49500,
    "priceLabel": "U$S 49.500",
@@ -172,7 +172,7 @@
   {
    "firstSeen": "2026-11-27T15:46:33Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 54500,
    "priceLabel": "U$S 54.500",
@@ -187,7 +187,7 @@
   {
    "firstSeen": "2026-11-12T12:00:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 55000,
    "priceLabel": "U$S 55.000",
@@ -204,7 +204,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 55000,
    "priceLabel": "U$S 55.000",
@@ -217,9 +217,24 @@
    "id": "MLU-1470734026"
   },
   {
+   "firstSeen": "2026-12-21T13:01:49Z",
+   "group": "costa",
+   "lastSeen": "2026-12-21T15:48:33Z",
+   "location": "Piriápolis",
+   "price": 55000,
+   "priceLabel": "U$S 55.000",
+   "recencyBadge": "semana",
+   "source": "mercadolibre",
+   "status": "confirmed",
+   "title": "Apartamento De Plancha, Amueblado, Completo, Zona Residencial Cerca Del Centro Y Comercios, A 4 Cuadras De La Playa.",
+   "type": "1 dormitorio",
+   "url": "https://apartamento.mercadolibre.com.uy/MLU-1563365096-apartamento-de-plancha-amueblado-completo-zona-residencial-cerca-del-centro-y-comercios-a-4-cuadras-de-la-playa-_JM",
+   "id": "MLU-1563365096"
+  },
+  {
    "firstSeen": "2026-12-04T15:58:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 60000,
    "priceLabel": "U$S 60.000",
@@ -234,7 +249,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Piriápolis",
    "price": 60000,
    "priceLabel": "U$S 60.000",
@@ -249,7 +264,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 62000,
    "priceLabel": "U$S 62.000",
@@ -264,7 +279,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 62900,
    "priceLabel": "U$S 62.900",
@@ -279,7 +294,7 @@
   {
    "firstSeen": "2026-12-18T15:43:27Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 62900,
    "priceLabel": "U$S 62.900",
@@ -294,7 +309,7 @@
   {
    "firstSeen": "2026-11-13T15:54:27Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 63000,
    "priceLabel": "U$S 63.000",
@@ -309,7 +324,7 @@
   {
    "firstSeen": "2026-11-26T15:59:27Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -324,7 +339,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -339,7 +354,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -354,7 +369,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -369,7 +384,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -384,7 +399,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -399,7 +414,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -414,7 +429,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 64000,
    "priceLabel": "U$S 64.000",
@@ -429,7 +444,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -444,7 +459,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -459,7 +474,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -476,7 +491,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -491,7 +506,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -506,7 +521,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -521,7 +536,7 @@
   {
    "firstSeen": "2026-09-28T20:05:00.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -536,7 +551,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -551,7 +566,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -566,7 +581,7 @@
   {
    "firstSeen": "2026-11-25T16:07:58Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 65000,
    "priceLabel": "U$S 65.000",
@@ -581,7 +596,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 66500,
    "priceLabel": "U$S 66.500",
@@ -596,7 +611,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 66500,
    "priceLabel": "U$S 66.500",
@@ -611,7 +626,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 66500,
    "priceLabel": "U$S 66.500",
@@ -626,7 +641,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 66500,
    "priceLabel": "U$S 66.500",
@@ -639,9 +654,39 @@
    "id": "IC-194087220"
   },
   {
+   "firstSeen": "2026-12-21T13:01:49Z",
+   "group": "centro",
+   "lastSeen": "2026-12-21T15:48:33Z",
+   "location": "Centro",
+   "price": 67000,
+   "priceLabel": "U$S 67.000",
+   "recencyBadge": null,
+   "source": "mercadolibre",
+   "status": "confirmed",
+   "title": "Venta Apartamento De 2 Dormitorios Centro",
+   "type": "2 dormitorios",
+   "url": "https://apartamento.mercadolibre.com.uy/MLU-1563481818-venta-apartamento-de-2-dormitorios-centro-_JM",
+   "id": "MLU-1563481818"
+  },
+  {
+   "firstSeen": "2026-12-21T13:01:49Z",
+   "group": "centro",
+   "lastSeen": "2026-12-21T15:48:33Z",
+   "location": "Centro",
+   "price": 67000,
+   "priceLabel": "U$S 67.000",
+   "recencyBadge": "semana",
+   "source": "mercadolibre",
+   "status": "confirmed",
+   "title": "Apartamento Para Reciclar De Dos Dormitorios En El Centro",
+   "type": "2 dormitorios",
+   "url": "https://apartamento.mercadolibre.com.uy/MLU-706265305-apartamento-para-reciclar-de-dos-dormitorios-en-el-centro-_JM",
+   "id": "MLU-706265305"
+  },
+  {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 67000,
    "priceLabel": "U$S 67.000",
@@ -658,7 +703,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 67000,
    "priceLabel": "U$S 67.000",
@@ -675,7 +720,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 67000,
    "priceLabel": "U$S 67.000",
@@ -688,9 +733,24 @@
    "id": "MLU-1493240680"
   },
   {
+   "firstSeen": "2026-12-21T13:01:49Z",
+   "group": "centro",
+   "lastSeen": "2026-12-21T15:48:33Z",
+   "location": "Centro",
+   "price": 67000,
+   "priceLabel": "U$S 67.000",
+   "recencyBadge": null,
+   "source": "infocasas",
+   "status": "confirmed",
+   "title": "Venta Apartamento De 2 Dormitorios Centro",
+   "type": "2 dormitorios",
+   "url": "https://www.infocasas.com.uy/venta-apartamento-de-2-dormitorios-centro/194764438",
+   "id": "IC-194764438"
+  },
+  {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 67000,
    "priceLabel": "U$S 67.000",
@@ -705,7 +765,7 @@
   {
    "firstSeen": "2026-11-03T16:17:53Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 67990,
    "priceLabel": "U$S 67.990",
@@ -720,7 +780,7 @@
   {
    "firstSeen": "2026-10-30T16:42:10Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 67990,
    "priceLabel": "U$S 67.990",
@@ -735,7 +795,7 @@
   {
    "firstSeen": "2026-11-17T15:45:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 68000,
    "priceLabel": "U$S 68.000",
@@ -750,7 +810,7 @@
   {
    "firstSeen": "2026-11-16T17:02:10Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 68000,
    "priceLabel": "U$S 68.000",
@@ -765,7 +825,7 @@
   {
    "firstSeen": "2026-11-16T17:02:10Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 68000,
    "priceLabel": "U$S 68.000",
@@ -780,7 +840,7 @@
   {
    "firstSeen": "2026-12-04T16:18:02Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 68000,
    "priceLabel": "U$S 68.000",
@@ -795,7 +855,7 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 68000,
    "priceLabel": "U$S 68.000",
@@ -810,7 +870,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 68000,
    "priceLabel": "U$S 68.000",
@@ -825,7 +885,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 68500,
    "priceLabel": "U$S 68.500",
@@ -838,39 +898,24 @@
    "id": "MLU-1469351380"
   },
   {
-   "firstSeen": "2026-11-30T13:26:22Z",
+   "firstSeen": "2026-12-21T13:01:49Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
-   "location": "Centro",
-   "price": 69000,
-   "priceLabel": "U$S 69.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta Apartamento De 2 Dormitorios Centro",
-   "type": "2 dormitorios",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1548359040-venta-apartamento-de-2-dormitorios-centro-_JM",
-   "id": "MLU-1548359040"
-  },
-  {
-   "firstSeen": "2026-12-01T16:03:19Z",
-   "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 69000,
    "priceLabel": "U$S 69.000",
    "recencyBadge": null,
    "source": "infocasas",
    "status": "confirmed",
-   "title": "Venta Apartamento De 2 Dormitorios Centro",
-   "type": "2 dormitorios",
-   "url": "https://www.infocasas.com.uy/venta-apartamento-de-2-dormitorios-centro/194685120",
-   "id": "IC-194685120"
+   "title": "Apartamento De 1 Dormitorio Con Renta En Paso De Las Duranas",
+   "type": "1 dormitorio",
+   "url": "https://www.infocasas.com.uy/apartamento-de-1-dormitorio-con-renta-en-paso-de-las-duranas/194764584",
+   "id": "IC-194764584"
   },
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 69900,
    "priceLabel": "U$S 69.900",
@@ -885,7 +930,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 70000,
    "priceLabel": "U$S 70.000",
@@ -902,7 +947,7 @@
   {
    "firstSeen": "2026-11-30T15:52:37Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 70000,
    "priceLabel": "U$S 70.000",
@@ -917,7 +962,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 70000,
    "priceLabel": "U$S 70.000",
@@ -932,7 +977,7 @@
   {
    "firstSeen": "2026-09-29T17:23:40.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 70000,
    "priceLabel": "U$S 70.000",
@@ -947,7 +992,7 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 70000,
    "priceLabel": "U$S 70.000",
@@ -962,7 +1007,7 @@
   {
    "firstSeen": "2026-12-10T15:43:48Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 72000,
    "priceLabel": "U$S 72.000",
@@ -977,7 +1022,7 @@
   {
    "firstSeen": "2026-11-04T19:16:32Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 72000,
    "priceLabel": "U$S 72.000",
@@ -992,7 +1037,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 72000,
    "priceLabel": "U$S 72.000",
@@ -1007,7 +1052,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 72000,
    "priceLabel": "U$S 72.000",
@@ -1022,7 +1067,7 @@
   {
    "firstSeen": "2026-12-11T16:23:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 72000,
    "priceLabel": "U$S 72.000",
@@ -1037,7 +1082,7 @@
   {
    "firstSeen": "2026-12-11T16:23:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 74900,
    "priceLabel": "U$S 74.900",
@@ -1052,7 +1097,7 @@
   {
    "firstSeen": "2026-11-26T15:59:27Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 74900,
    "priceLabel": "U$S 74.900",
@@ -1067,7 +1112,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 74900,
    "priceLabel": "U$S 74.900",
@@ -1082,7 +1127,7 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 74900,
    "priceLabel": "U$S 74.900",
@@ -1097,7 +1142,7 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 74900,
    "priceLabel": "U$S 74.900",
@@ -1110,24 +1155,9 @@
    "id": "MLU-704195729"
   },
   {
-   "firstSeen": "2026-12-11T16:23:21Z",
-   "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
-   "location": "Centro",
-   "price": 75000,
-   "priceLabel": "U$S 75.000",
-   "recencyBadge": null,
-   "source": "mercadolibre",
-   "status": "confirmed",
-   "title": "Venta De Apartamento Monoambiente En Centro",
-   "type": "monoambiente",
-   "url": "https://apartamento.mercadolibre.com.uy/MLU-1556898106-venta-de-apartamento-monoambiente-en-centro-_JM",
-   "id": "MLU-1556898106"
-  },
-  {
    "firstSeen": "2026-11-26T15:59:27Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1140,9 +1170,24 @@
    "id": "MLU-1545975380"
   },
   {
+   "firstSeen": "2026-12-21T13:01:49Z",
+   "group": "centro",
+   "lastSeen": "2026-12-21T15:48:33Z",
+   "location": "Centro",
+   "price": 75000,
+   "priceLabel": "U$S 75.000",
+   "recencyBadge": null,
+   "source": "mercadolibre",
+   "status": "confirmed",
+   "title": "Venta De Apartamento Monoambiente En Centro",
+   "type": "monoambiente",
+   "url": "https://apartamento.mercadolibre.com.uy/MLU-706318665-venta-de-apartamento-monoambiente-en-centro-_JM",
+   "id": "MLU-706318665"
+  },
+  {
    "firstSeen": "2026-12-09T00:00:00Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1157,7 +1202,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1172,7 +1217,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1187,7 +1232,7 @@
   {
    "firstSeen": "2026-12-11T16:23:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1202,7 +1247,7 @@
   {
    "firstSeen": "2026-11-17T15:45:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1217,7 +1262,7 @@
   {
    "firstSeen": "2026-11-27T15:46:33Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1232,7 +1277,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1247,7 +1292,7 @@
   {
    "firstSeen": "2026-12-03T15:53:06Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1262,7 +1307,7 @@
   {
    "firstSeen": "2026-11-09T13:58:25Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1277,7 +1322,7 @@
   {
    "firstSeen": "2026-12-11T16:23:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1292,7 +1337,7 @@
   {
    "firstSeen": "2026-11-17T15:45:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 75000,
    "priceLabel": "U$S 75.000",
@@ -1307,7 +1352,7 @@
   {
    "firstSeen": "2026-11-09T15:45:04Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 76000,
    "priceLabel": "U$S 76.000",
@@ -1322,7 +1367,7 @@
   {
    "firstSeen": "2026-11-18T17:48:50Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 76000,
    "priceLabel": "U$S 76.000",
@@ -1337,7 +1382,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 76000,
    "priceLabel": "U$S 76.000",
@@ -1352,7 +1397,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 76000,
    "priceLabel": "U$S 76.000",
@@ -1367,7 +1412,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 77000,
    "priceLabel": "U$S 77.000",
@@ -1382,7 +1427,7 @@
   {
    "firstSeen": "2026-11-23T18:11:53Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 77000,
    "priceLabel": "U$S 77.000",
@@ -1397,7 +1442,7 @@
   {
    "firstSeen": "2026-10-05T16:18:50Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77000,
    "priceLabel": "U$S 77.000",
@@ -1414,7 +1459,7 @@
   {
    "firstSeen": "2026-10-23T16:15:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77000,
    "priceLabel": "U$S 77.000",
@@ -1429,7 +1474,7 @@
   {
    "firstSeen": "2026-12-01T16:03:19Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1444,7 +1489,7 @@
   {
    "firstSeen": "2026-11-18T17:48:50Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1459,7 +1504,7 @@
   {
    "firstSeen": "2026-11-27T15:46:33Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1474,7 +1519,7 @@
   {
    "firstSeen": "2026-11-30T13:37:51Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1489,7 +1534,7 @@
   {
    "firstSeen": "2026-11-26T16:10:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1504,7 +1549,7 @@
   {
    "firstSeen": "2026-11-27T15:46:33Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1519,7 +1564,7 @@
   {
    "firstSeen": "2026-11-18T17:48:50Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1534,7 +1579,7 @@
   {
    "firstSeen": "2026-11-30T13:26:22Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 77800,
    "priceLabel": "U$S 77.800",
@@ -1549,7 +1594,7 @@
   {
    "firstSeen": "2026-10-15T16:12:45Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 78000,
    "priceLabel": "U$S 78.000",
@@ -1564,7 +1609,7 @@
   {
    "firstSeen": "2026-11-16T17:49:46Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 78000,
    "priceLabel": "U$S 78.000",
@@ -1579,7 +1624,7 @@
   {
    "firstSeen": "2026-11-17T15:45:21Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 78500,
    "priceLabel": "U$S 78.500",
@@ -1594,7 +1639,7 @@
   {
    "firstSeen": "2026-12-04T15:58:00Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 78900,
    "priceLabel": "U$S 78.900",
@@ -1609,7 +1654,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1624,11 +1669,11 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 79000,
    "priceLabel": "U$S 79.000",
-   "recencyBadge": "semana",
+   "recencyBadge": null,
    "source": "mercadolibre",
    "status": "confirmed",
    "title": "Venta Apartamento Monoambiente Centro Montevideo V",
@@ -1639,7 +1684,7 @@
   {
    "firstSeen": "2026-11-16T17:40:45Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1654,7 +1699,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1669,7 +1714,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1684,7 +1729,7 @@
   {
    "firstSeen": "2026-11-17T15:45:21Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1699,7 +1744,7 @@
   {
    "firstSeen": "2026-11-12T12:00:00Z",
    "group": "ciudad_vieja",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Ciudad Vieja",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1714,7 +1759,7 @@
   {
    "firstSeen": "2026-10-29T15:23:38Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1729,7 +1774,7 @@
   {
    "firstSeen": "2026-12-10T15:43:48Z",
    "group": "centro",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Centro",
    "price": 79000,
    "priceLabel": "U$S 79.000",
@@ -1744,7 +1789,7 @@
   {
    "firstSeen": "2026-11-18T17:48:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 79500,
    "priceLabel": "U$S 79.500",
@@ -1761,7 +1806,7 @@
   {
    "firstSeen": "2026-11-18T17:48:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 79500,
    "priceLabel": "U$S 79.500",
@@ -1778,7 +1823,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 80000,
    "priceLabel": "U$S 80.000",
@@ -1793,7 +1838,7 @@
   {
    "firstSeen": "2026-12-17T15:35:00Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 80000,
    "priceLabel": "U$S 80.000",
@@ -1808,7 +1853,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 81900,
    "priceLabel": "U$S 81.900",
@@ -1823,7 +1868,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 81900,
    "priceLabel": "U$S 81.900",
@@ -1838,7 +1883,7 @@
   {
    "firstSeen": "2026-09-24T16:10:16.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 81900,
    "priceLabel": "U$S 81.900",
@@ -1853,7 +1898,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 81900,
    "priceLabel": "U$S 81.900",
@@ -1868,7 +1913,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1883,7 +1928,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1898,7 +1943,7 @@
   {
    "firstSeen": "2026-11-09T14:05:18Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1913,7 +1958,7 @@
   {
    "firstSeen": "2026-11-09T14:05:18Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1928,7 +1973,7 @@
   {
    "firstSeen": "2026-11-19T15:53:55Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1943,7 +1988,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1958,7 +2003,7 @@
   {
    "firstSeen": "2026-11-20T15:55:15Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1973,7 +2018,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -1988,7 +2033,7 @@
   {
    "firstSeen": "2026-09-28T20:05:00.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -2003,7 +2048,7 @@
   {
    "firstSeen": "2026-11-16T17:02:10Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -2018,7 +2063,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -2033,7 +2078,7 @@
   {
    "firstSeen": "2026-10-06T16:25:00.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -2048,7 +2093,7 @@
   {
    "firstSeen": "2026-11-09T13:58:25Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -2063,7 +2108,7 @@
   {
    "firstSeen": "2026-10-12T13:00:00Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 83000,
    "priceLabel": "U$S 83.000",
@@ -2078,7 +2123,7 @@
   {
    "firstSeen": "2026-12-11T16:23:21Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 85000,
    "priceLabel": "U$S 85.000",
@@ -2093,7 +2138,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Piriápolis",
    "price": 85000,
    "priceLabel": "U$S 85.000",
@@ -2108,7 +2153,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Piriápolis",
    "price": 85000,
    "priceLabel": "U$S 85.000",
@@ -2123,7 +2168,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Piriápolis",
    "price": 85000,
    "priceLabel": "U$S 85.000",
@@ -2138,7 +2183,7 @@
   {
    "firstSeen": "2026-12-08T15:47:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 86000,
    "priceLabel": "U$S 86.000",
@@ -2151,9 +2196,24 @@
    "id": "MLU-705342835"
   },
   {
+   "firstSeen": "2026-12-21T13:01:49Z",
+   "group": "costa",
+   "lastSeen": "2026-12-21T15:48:33Z",
+   "location": "Piriápolis",
+   "price": 87000,
+   "priceLabel": "U$S 87.000",
+   "recencyBadge": "semana",
+   "source": "mercadolibre",
+   "status": "confirmed",
+   "title": "Venta Apartamento 2 Dormitorios. Piriápolis, Maldonado",
+   "type": "2 dormitorios",
+   "url": "https://apartamento.mercadolibre.com.uy/MLU-706266993-venta-apartamento-2-dormitorios-piriapolis-maldonado-_JM",
+   "id": "MLU-706266993"
+  },
+  {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 88000,
    "priceLabel": "U$S 88.000",
@@ -2168,7 +2228,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 88000,
    "priceLabel": "U$S 88.000",
@@ -2183,7 +2243,7 @@
   {
    "firstSeen": "2026-10-23T16:18:18Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 89000,
    "priceLabel": "U$S 89.000",
@@ -2198,11 +2258,11 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 89000,
    "priceLabel": "U$S 89.000",
-   "recencyBadge": "semana",
+   "recencyBadge": null,
    "source": "mercadolibre",
    "status": "confirmed",
    "title": "Venta Monoambiente",
@@ -2213,7 +2273,7 @@
   {
    "firstSeen": "2026-11-18T17:48:50Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 90000,
    "priceLabel": "U$S 90.000",
@@ -2228,7 +2288,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 90000,
    "priceLabel": "U$S 90.000",
@@ -2243,7 +2303,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 90000,
    "priceLabel": "U$S 90.000",
@@ -2258,7 +2318,7 @@
   {
    "firstSeen": "2026-12-16T14:13:40Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 90000,
    "priceLabel": "U$S 90.000",
@@ -2273,7 +2333,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 93000,
    "priceLabel": "U$S 93.000",
@@ -2288,7 +2348,7 @@
   {
    "firstSeen": "2026-10-29T15:23:38Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 93000,
    "priceLabel": "U$S 93.000",
@@ -2303,7 +2363,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2318,7 +2378,7 @@
   {
    "firstSeen": "2026-11-06T15:48:53Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2333,7 +2393,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2348,7 +2408,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2363,7 +2423,7 @@
   {
    "firstSeen": "2026-10-02T14:03:35Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2378,7 +2438,7 @@
   {
    "firstSeen": "2026-11-10T15:49:48Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2393,7 +2453,7 @@
   {
    "firstSeen": "2026-11-20T15:47:25Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2408,7 +2468,7 @@
   {
    "firstSeen": "2026-10-29T15:23:38Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2423,7 +2483,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
@@ -2438,7 +2498,7 @@
   {
    "firstSeen": "2026-09-24T00:09:42.000Z",
    "group": "costa",
-   "lastSeen": "2026-12-18T15:43:27Z",
+   "lastSeen": "2026-12-21T15:48:33Z",
    "location": "Punta del Este",
    "price": 95000,
    "priceLabel": "U$S 95.000",
